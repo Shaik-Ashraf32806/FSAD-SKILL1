@@ -1,0 +1,6 @@
+Git Version Control Notes
+
+1. Git is a distributed version control system used to track changes in source code.
+2. It helps multiple developers collaborate on the same project efficiently.
+3. A repository (repo) stores project files and their history.
+4. git init is used to initialize a new repository.
